@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cft27vm11asta"
-path="res://.godot/imported/Lookahead.png-cdc937b3c00ed17cbe3e4125d1b46c8c.ctex"
+uid="uid://c20r2gh6gvlis"
+path="res://.godot/imported/Lookahead.png-8ed32b2af63282bc2e2a527b23fe4e65.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://lookahe.ad_export/Lookahead/Lookahead.png"
-dest_files=["res://.godot/imported/Lookahead.png-cdc937b3c00ed17cbe3e4125d1b46c8c.ctex"]
+source_file="res://hour/Lookahead.png"
+dest_files=["res://.godot/imported/Lookahead.png-8ed32b2af63282bc2e2a527b23fe4e65.ctex"]
 
 [params]
 
